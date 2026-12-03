@@ -1,0 +1,7 @@
+TECHOPS FUTURE CAM — PROTÓTIPO
+1. Crie uma conta em github.com e um repositório público (somente após aprovação interna do Itaú).
+2. Envie index.html e painel.jpg para a raiz do repositório, usando Add file > Upload files.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Abra o endereço HTTPS informado pelo GitHub Pages no Safari ou Chrome e autorize a câmera.
+5. Teste os três cenários, câmera frontal/traseira, foto em grupo e compartilhamento. Gere um QR Code do endereço definitivo.
+O modelo MediaPipe é carregado de CDN externa; o processamento da imagem é local. Não há backend nem upload de fotos implementado. Acesso à CDN gera tráfego de rede normal. Não foi testado em aparelhos reais. O plano gratuito e a política de publicação devem ser confirmados. A segmentação pode falhar em grupos ou iluminação baixa. Não publique marca ou conteúdo corporativo sem aprovação.
